@@ -1,0 +1,38 @@
+# Never commit user data, photos, credentials or local state
+.DS_Store
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.nef
+*.NEF
+*.mov
+*.MOV
+*.mp4
+*.MP4
+queue.json
+*.sqlite
+*.sqlite3
+*.db
+*.key
+*.p12
+*.p8
+*.mobileprovision
+.env
+.env.*
+*.log
+
+# macOS build files
+.build/
+DerivedData/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Local updates staging
+UpdateStaging-*/
+Backups/
